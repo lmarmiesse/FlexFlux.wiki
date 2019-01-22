@@ -1,5 +1,6 @@
 Download the latest version of FlexFlux !
 
+[FlexFlux 2.2](http://lipm-bioinfo.toulouse.inra.fr/flexflux/download/FlexFlux.2.2.zip)
 
 [FlexFlux 2.1](http://lipm-bioinfo.toulouse.inra.fr/flexflux/download/FlexFlux_2.1.zip)
 
